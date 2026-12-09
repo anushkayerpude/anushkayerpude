@@ -2,9 +2,9 @@
 
 # 𓆩♡𓆪 Hii, I'm Anushka Yerpude
 
-### Quantitative ML · Computer Vision · Robotics & Autonomous Systems
+### ML Harnessing · Computer Vision · 3D & Interactive Systems
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2500&pause=800&color=FF2A85&center=true&vCenter=true&width=650&lines=Quantitative+ML+%E2%80%A2+Computer+Vision+%E2%80%A2+Robotics;Training+models%2C+tuning+weights+%26+simulating+robotics;Loss+functions%2C+visual+telemetry+%26+autonomous+systems;Probably+waiting+for+an+epoch+to+converge..." />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2500&pause=800&color=FF2A85&center=true&vCenter=true&width=650&lines=ML+Harnessing+%E2%80%A2+Computer+Vision+%E2%80%A2+3D+Systems;Harnessing+PyTorch%2C+Scikit-Learn+%26+real-world+telemetry;CV+pipelines%2C+geospatial+engines+%26+Unity+sonar+worlds;Probably+tuning+a+model%2C+shader%2C+or+pipeline..." />
 
 <br>
 
@@ -25,51 +25,50 @@
 
 ```txt
 name      : Anushka Yerpude
-role      : Quantitative ML & Computer Vision Enthusiast
-focus     : Quant ML × Computer Vision × Robotics
-toolkit   : PyTorch · OpenCV · Numerical Optimization · Simulation
-currently : Training models, tuning weights & simulating systems
-status    : waiting for loss curves to behave...
+role      : ML Systems & Computer Vision Engineer
+focus     : ML Harnessing × Computer Vision × 3D & Applied Systems
+toolkit   : PyTorch · Scikit-Learn · FastAPI · Next.js · Unity · Flutter
+currently : Harnessing ML models, CV pipelines & interactive 3D worlds
+status    : turning messy telemetry, pixels & audio into working systems...
 ```
 
-I operate at the intersection of quantitative machine learning, computer vision, and robotics — turning numbers, cameras, and code into models that actually learn and autonomous systems that perceive.
+I focus on harnessing machine learning, computer vision, and interactive 3D systems — turning raw sensor telemetry, camera feeds, geospatial data, and game environments into models and products that work reliably in practice.
 
 I build around:
-- ⟡ Quantitative ML & Risk Engines
-- ⟢ Computer Vision & Tracking
-- ✦ Training Deep Models
-- ◈ Robotics & Sensor Fusion
-- ✧ Autonomous Navigation & SLAM
-- 𖥔 Mathematical Calibration
+- ⟡ ML Harnessing & Evidence-Fused Scoring Pipelines
+- ⟢ Applied Computer Vision & MobileNetV3 / PyTorch Workflows
+- ✦ Autonomous Perception & Telemetry Anomaly Detection
+- ◈ Geospatial Intelligence & Hyperlocal Optimization
+- ✧ Unity 6 LTS Game AI, Echo Sonar & 3D Shaders
+- 𖥔 Cross-Platform Apps (Next.js, FastAPI, Flutter)
 
-If it involves training models, computer vision, robots, or autonomous systems, I'm probably building it.
-
----
-
-### 𓆩 ⟡ 𓆪 Mathematical Foundations
-
-> *These subjects distinguish quantitative ML from simply using machine learning libraries.*
-
-- ▫️ Linear Algebra
-- ▫️ Calculus
-- ▫️ Probability Theory
-- ▫️ Statistics
-- ▫️ Optimization Theory
-- ▫️ Numerical Analysis
-- ▫️ Stochastic Processes
+If it involves harnessing ML for real-world data, building CV pipelines, or crafting 3D interactive worlds, I'm probably building it.
 
 ---
 
-### 𓆩 𖥔 𓆪 Currently Learning
+### 𓆩 ⟡ 𓆪 Engineering Foundations
 
-> *Actively developing core mathematical rigor and computational depth.*
+> *The core building blocks behind how I harness ML and build systems.*
 
-- ▫️ Mathematical foundations of machine learning
-- ▫️ Statistical modelling and hypothesis testing
-- ▫️ Time series forecasting
-- ▫️ Financial data analysis
-- ▫️ Optimization algorithms
-- ▫️ Data Structures and Algorithms in C++
+- ▫️ ML Harnessing & Deterministic + AI Hybrid Pipelines
+- ▫️ Computer Vision & Transfer Learning (PyTorch / TorchVision)
+- ▫️ Statistical Anomaly Detection & Biomass Modeling
+- ▫️ Geospatial Scoring & Multi-Source Telemetry Fusion
+- ▫️ Perception Architectures (Detection, Tracking, Depth, TTC)
+- ▫️ 3D Shaders, Acoustic Sonar & Game AI Mechanics
+- ▫️ Cross-Platform Engineering (FastAPI, Next.js, Flutter, Docker)
+
+---
+
+### 𓆩 𖥔 𓆪 Currently Exploring & Building
+
+> *Actively sharpening my craft across ML harnessing, vision, and 3D systems.*
+
+- ▫️ Harnessing lightweight PyTorch / TorchVision models for real-time CV feedback
+- ▫️ Modular autonomous perception pipelines (NeuroDrive)
+- ▫️ Physics-informed ML & verifiable environmental telemetry (BioCarbonMRV)
+- ▫️ 3D graphics, shaders & AI behaviors in Unity 6 LTS and Three.js
+- ▫️ Low-latency Python + TypeScript inference and telemetry backends
 
 ---
 
@@ -78,34 +77,34 @@ If it involves training models, computer vision, robots, or autonomous systems, 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>✦ Quantitative ML</h3>
-      Statistical Modeling<br>
-      Time-Series & Risk Engines<br>
-      Loss Optimization & Backtesting<br>
-      Predictive Analytics
+      <h3>✦ ML Harnessing</h3>
+      PyTorch & TorchVision CV Pipelines<br>
+      Scikit-Learn & Physics-Informed Modeling<br>
+      Deterministic + AI Evidence Fusion<br>
+      Automated Anomaly & Triage Engines
     </td>
     <td width="50%" valign="top">
-      <h3>⟢ Computer Vision</h3>
-      Object Detection & Tracking<br>
-      Monocular Depth Estimation<br>
-      Camera Calibration & SLAM<br>
-      Visual Telemetry Pipelines
+      <h3>⟢ Computer Vision & Perception</h3>
+      MobileNetV3 Defect & Texture Inspection<br>
+      Continuous Dataset & Retraining Loops<br>
+      Multi-Object Detection & Tracking Design<br>
+      Depth, Motion & Collision-Risk Modeling
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>◈ Robotics</h3>
-      Sensor Fusion & Kalman Filters<br>
-      Gazebo Simulation<br>
-      Kinematics & Motion Planning<br>
-      Control Systems
+      <h3>◈ 3D Worlds & Game AI</h3>
+      Unity 6 LTS & C# Gameplay Systems<br>
+      360° Acoustic Echo Sonar & Shaders<br>
+      Autonomous Ghost Patrol & Pursuit AI<br>
+      Three.js & WebGL Visual Experiences
     </td>
     <td width="50%" valign="top">
-      <h3>✧ Autonomous Systems</h3>
-      SLAM & Spatial Mapping<br>
-      LiDAR & Telemetry Pipelines<br>
-      Trajectory Prediction<br>
-      Edge Inference
+      <h3>✧ Applied Systems & Apps</h3>
+      FastAPI, Next.js 16 & React Backends<br>
+      Geospatial & Transit Telemetry Engines<br>
+      Cross-Platform Flutter & Dart Apps<br>
+      WebSockets, Plotly & Dockerized Builds
     </td>
   </tr>
 </table>
@@ -115,18 +114,18 @@ If it involves training models, computer vision, robots, or autonomous systems, 
 ### 𓆩 ✶ 𓆪 Tech Arsenal
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=python,cpp,pytorch,tensorflow,opencv,fastapi,postgres,docker,ts,js,react,nextjs,tailwind,vite,flutter,dart,git,github,linux,macos&perline=10" />
+  <img src="https://skillicons.dev/icons?i=python,pytorch,sklearn,ts,js,cs,dart,fastapi,nextjs,react,tailwind,vite,threejs,flutter,firebase,docker,unity,git,github,macos&perline=10" />
 </div>
 
 <br>
 
 ```txt
-Operating System → MacOS 
-Languages        → Python · C++ · TypeScript · JavaScript
-Quant & ML       → PyTorch · TensorFlow · Scikit-Learn · NumPy · Pandas · SciPy · Statsmodels · XGBoost
-Computer Vision  → OpenCV · YOLO · TorchVision · Monocular Depth · Camera Calibration · LiDAR Simulation
-Robotics & Stack → Gazebo · ROS · Sensor Fusion · LiDAR · SLAM
-Backend & Infra  → FastAPI · Docker · PostgreSQL · Redis · Node.js · WebSockets · Git
+Operating System → macOS
+Languages        → Python · TypeScript · JavaScript · C# · Dart
+ML & Vision      → PyTorch · TorchVision · Scikit-Learn · Pandas · NumPy · SciPy · Gemini API
+Frontend & 3D    → Next.js 16 · React · Vite · Tailwind CSS · Three.js · Plotly · Recharts
+Geospatial & RT  → Leaflet · MapLibre GL · WebSockets · ReportLab
+Backend & Mobile → FastAPI · Streamlit · Flutter · Unity 6 LTS · Firebase · Docker
 ```
 
 ---
@@ -136,66 +135,66 @@ Backend & Infra  → FastAPI · Docker · PostgreSQL · Redis · Node.js · WebS
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/anushkayerpude/RiskNet">⟡ RiskNet</a></h3>
-      <p><em>ML-Powered Portfolio Risk Engine & Forecasting System</em></p>
-      <p>Quantitative financial risk analytics engine focused on tail-risk evaluation rather than stock prices. Computes Value-at-Risk, Expected Shortfall, volatility forecasting via GARCH & machine learning models, market regime detection, and backtesting.</p>
+      <h3><a href="https://github.com/anushkayerpude/SLAM-game">🦇 BATMAN: Gotham City (SLAM-game)</a></h3>
+      <p><em>3D Acoustic Echo-Sonar Stealth Infiltration Game</em></p>
+      <p>Built in <strong>Unity 6 LTS</strong> (<code>C#</code>). Navigate pitch-black Gotham docks using a 360° Echo Pulse Sonar Suit, evade AI-driven spectral ghosts across three threat levels, defuse 5 dirty bombs, and reach extraction with a cinematic prologue and WebGL build.</p>
       <br>
-      <code>Python</code> <code>PyTorch</code> <code>XGBoost</code> <code>Scikit-learn</code> <code>GARCH</code> <code>Plotly</code>
+      <code>C#</code> <code>Unity 6 LTS</code> <code>Game AI</code> <code>3D Shaders</code> <code>WebGL</code>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/anushkayerpude/NeuroDrive">◈ NeuroDrive</a></h3>
-      <p><em>Deep Learning Autonomous Driving Perception Stack</em></p>
-      <p>Modular road-scene vision and perception stack for autonomous robotics. Integrates YOLO object detection, ByteTrack tracking, lane segmentation, monocular depth estimation, Kalman filter sensor fusion, LSTM/Transformer trajectory prediction, and Time-to-Collision risk scoring.</p>
+      <h3><a href="https://github.com/anushkayerpude/What-is-wrong-with-my-cookie">◈ What Is Wrong With My Cookie?</a></h3>
+      <p><em>Illuminated Dessert Scroll & Computer-Vision Baking Assistant</em></p>
+      <p>Watercolor Veda-manuscript baking web app featuring <code>0.5×–4×</code> recipe scaling, dietary swaps, and a live webcam/upload inspection pipeline powered by PyTorch/TorchVision (MobileNetV3), FastAPI inference, and a continuous-learning feedback loop.</p>
       <br>
-      <code>Python</code> <code>PyTorch</code> <code>OpenCV</code> <code>Kalman Filter</code> <code>FastAPI</code> <code>Computer Vision</code>
+      <code>JavaScript</code> <code>Python</code> <code>PyTorch</code> <code>TorchVision</code> <code>FastAPI</code> <code>Computer Vision</code>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/anushkayerpude/VanGuard">✦ VanGuard</a></h3>
-      <p><em>Tactical Command Dashboard & Intelligence Fusion Engine</em></p>
-      <p>Defense-grade situational awareness and decision-support platform built for <strong>HackHertz 2026</strong>. Features a dark military HUD, Leaflet tactical map with 4D time-scrubbing replay, Gemini structured-output intelligence briefings, real-time WebSocket telemetry, and Web Speech synthetic voice alerts.</p>
+      <h3><a href="https://github.com/anushkayerpude/open-wrapped">🎧 open-wrapped</a></h3>
+      <p><em>Cross-Platform Music Year in Review</em></p>
+      <p>Unified music Wrapped experience combining listening history across Spotify, Apple Music, and YouTube Music into top tracks, artists, minutes listened, and shareable visual summary cards.</p>
       <br>
-      <code>TypeScript</code> <code>React</code> <code>Node.js</code> <code>Leaflet</code> <code>Gemini AI</code> <code>WebSockets</code>
+      <code>Next.js 16</code> <code>TypeScript</code> <code>React 19</code> <code>Three.js</code> <code>shadcn</code> <code>Tailwind</code>
     </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/anushkayerpude/pinas-portf">✶ Pinas-portf</a></h3>
-      <p><em>Tactical Fighter Jet Portfolio // Callsign VIPER-01</em></p>
-      <p>Aviation-grade personal portfolio inspired by 5th-gen fighter jets, featuring interactive HUD interfaces, procedural Web Audio soundscapes, and continuous-flow command drawers.</p>
-      <br>
-      <code>JavaScript</code> <code>Web Audio API</code> <code>Interactive UI</code> <code>Creative Tech</code>
-    </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/anushkayerpude/BioCarbonMRV">𖥔 BioCarbonMRV</a></h3>
-      <p><em>AI-Powered Algae Carbon Sequestration MRV Platform</em></p>
-      <p>Circular carbon verification system built for <strong>HackOut @ DA-IICT</strong>. Combines IoT pond sensors, remote sensing data, and biological growth equations with ML evidence fusion to monitor algae CO₂ uptake, detect anomalies, and produce verification-ready carbon passports.</p>
+      <p><em>AI-Powered Algae Carbon Sequestration dMRV Platform</em></p>
+      <p>Digital MRV platform built for <strong>HackOut @ DA-IICT</strong>. Reconciles IoT pond telemetry, hydro-met/remote-sensing proxies, and a Scikit-Learn biomass model with live WebSocket streaming, Leaflet/MapLibre maps, and tamper-evident verification workflows.</p>
       <br>
-      <code>Python</code> <code>FastAPI</code> <code>React</code> <code>Vite</code> <code>Docker</code> <code>IoT Telemetry</code>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/anushkayerpude/kaksha.ai">⟢ Kaksha.ai</a></h3>
-      <p><em>AI-Powered Academic ERP & Unified Teaching Ecosystem</em></p>
-      <p>Comprehensive academic operating system powered by <strong>Google Gemini 3.8 Flash</strong> and <strong>Next.js 16</strong>. Integrates prompt-to-pack teaching studios, teleprompter classroom mode, slide-grounded doubt solving, 5-mode student AI tutors, and automated Google Workspace exports.</p>
-      <br>
-      <code>Next.js 16</code> <code>TypeScript</code> <code>Gemini 3.8 Flash</code> <code>Firebase</code> <code>Tailwind</code>
+      <code>Python</code> <code>FastAPI</code> <code>Scikit-learn</code> <code>React 19</code> <code>TypeScript</code> <code>WebSockets</code> <code>Docker</code>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/anushkayerpude/mandi.ai">◇ Mandi.ai</a></h3>
-      <p><em>Hyperlocal Spatial Optimization Engine for Micro-Vendors</em></p>
-      <p>AI-powered spatial optimization platform for informal street vendors in Ahmedabad. Recommends what, where, and when to sell with ward-level risk scoring, high-contrast sunlight UI, vendor sales data flywheels, and multilingual Web Speech API narration in Gujarati, Hindi, and English.</p>
+      <p><em>Hyperlocal Geospatial Intelligence for Street Vendors</em></p>
+      <p>Decision platform for street vegetable and fruit vendors in Ahmedabad. Recommends what, where, and when to sell using ward-level demand, competition, and stability scoring plus APMC budget allocation over an interactive Leaflet map.</p>
       <br>
-      <code>Python</code> <code>FastAPI</code> <code>TypeScript</code> <code>Vite PWA</code> <code>GIS</code> <code>Web Speech API</code>
+      <code>TypeScript</code> <code>React</code> <code>Python</code> <code>FastAPI</code> <code>Leaflet</code> <code>Tailwind</code>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/anushkayerpude/paw-rakshak">✧ Paw-Rakshak</a></h3>
-      <p><em>Emergency Dispatch & Animal Care Response Network</em></p>
-      <p>A dedicated 102 emergency response platform for animals, connecting pet parents and rescuers directly with on-call veterinary clinics and ambulances during critical situations.</p>
+      <p><em>Community Emergency Animal Rescue & Triage Network</em></p>
+      <p>Cross-platform Flutter app deployed on Firebase Hosting connecting citizens, 5km-radius volunteer rescuers, and veterinary helplines with instant Gemini-powered emergency first-aid triage and a transparent care ledger.</p>
       <br>
-      <code>Flutter</code> <code>Dart</code> <code>Firebase</code> <code>Mobile HealthTech</code>
+      <code>Flutter</code> <code>Dart</code> <code>Gemini AI</code> <code>Firebase</code> <code>Material 3</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/anushkayerpude/TransitPulseAI">⟡ TransitPulse AI</a></h3>
+      <p><em>Public Transport Operations Intelligence & Morning Brief Engine</em></p>
+      <p>Built for <strong>DevFest Gandhinagar Metro Hacks (PS-13)</strong>. Consolidates GMRC Metro, Janmarg BRTS, and AMTS CSV feeds with deterministic anomaly detection, Gemini root-cause explanations, Streamlit & FastAPI backends, Plotly charts, and automated PDF brief exports.</p>
+      <br>
+      <code>Python</code> <code>FastAPI</code> <code>Streamlit</code> <code>Pandas</code> <code>Plotly</code> <code>Gemini API</code> <code>ReportLab</code>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/anushkayerpude/NeuroDrive">✦ NeuroDrive</a></h3>
+      <p><em>Modular Autonomous Driving Perception Architecture</em></p>
+      <p>Perception and road-scene understanding stack designed around YOLO object detection, ByteTrack multi-object tracking, lane segmentation, monocular depth estimation, Kalman-filter motion estimation, trajectory prediction, and Time-to-Collision risk analysis.</p>
+      <br>
+      <code>Python</code> <code>PyTorch</code> <code>OpenCV</code> <code>Kalman Filter</code> <code>FastAPI</code> <code>Computer Vision</code>
     </td>
   </tr>
 </table>
@@ -221,12 +220,12 @@ Backend & Infra  → FastAPI · Docker · PostgreSQL · Redis · Node.js · WebS
 ### 𓆩 ✧ 𓆪 Random Developer Lore
 
 ```txt
-☕ caffeine         ██████████  100%
-📉 loss converging   ████████░░   80%
-🤖 robot thoughts   █████████░   90%
-🧠 model training   ████████░░   85%
-🐈 cat obsession    ██████████  100%
-😴 sleep            ██░░░░░░░░   20%
+☕ caffeine          ██████████  100%
+🧠 ml harnessing     █████████░   90%
+🎮 unity & 3d tweaks ████████░░   85%
+🚀 hackathon sprints █████████░   90%
+🐈 cat obsession     ██████████  100%
+😴 sleep             ██░░░░░░░░   20%
 ```
 
 ---
@@ -254,4 +253,3 @@ Backend & Infra  → FastAPI · Docker · PostgreSQL · Redis · Node.js · WebS
   <br><br>
   <img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:FF2A85,100:4A044E" width="100%" />
 </div>
-
