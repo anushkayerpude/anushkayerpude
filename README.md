@@ -130,7 +130,7 @@ Backend & Mobile → FastAPI · Streamlit · Flutter · Unity 6 LTS · Firebase 
 
 ---
 
-### 𓆩 ◈ 𓆪 Tactical Hangar // Featured Projects
+### 𓆩 ◈ 𓆪 Tactical Hanger // Featured Projects
 
 <table>
   <tr>
