@@ -54,3 +54,107 @@
 </table>
 
 ---
+
+### 𓆩 ⟡ 𓆪 Engineering Foundations
+
+> *The core building blocks behind how I harness ML and build systems.*
+
+- ▫️ ML Harnessing & Deterministic + AI Hybrid Pipelines
+- ▫️ Computer Vision & Transfer Learning (PyTorch / TorchVision)
+- ▫️ Statistical Anomaly Detection & Biomass Modeling
+- ▫️ Geospatial Scoring & Multi-Source Telemetry Fusion
+- ▫️ Perception Architectures (Detection, Tracking, Depth, TTC)
+- ▫️ 3D Shaders, Acoustic Sonar & Game AI Mechanics
+- ▫️ Cross-Platform Engineering (FastAPI, Next.js, Flutter, Docker)
+
+
+—
+
+### 𓆩 ◈ 𓆪 Tactical Hangar // Featured Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/anushkayerpude/SLAM-game">🦇 BATMAN: Gotham City (SLAM-game)</a></h3>
+      <p><em>3D Acoustic Echo-Sonar Stealth Infiltration Game</em></p>
+      <p>Built in <strong>Unity 6 LTS</strong> (<code>C#</code>). Navigate pitch-black Gotham docks using a 360° Echo Pulse Sonar Suit, evade AI-driven spectral ghosts across three threat levels, defuse 5 dirty bombs, and reach extraction with a cinematic prologue and WebGL build.</p>
+      <br>
+      <code>C#</code> <code>Unity 6 LTS</code> <code>Game AI</code> <code>3D Shaders</code> <code>WebGL</code>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/anushkayerpude/What-is-wrong-with-my-cookie">◈ What Is Wrong With My Cookie?</a></h3>
+      <p><em>Illuminated Dessert Scroll & Computer-Vision Baking Assistant</em></p>
+      <p>Watercolor Veda-manuscript baking web app featuring <code>0.5×–4×</code> recipe scaling, dietary swaps, and a live webcam/upload inspection pipeline powered by PyTorch/TorchVision (MobileNetV3), FastAPI inference, and a continuous-learning feedback loop.</p>
+      <br>
+      <code>JavaScript</code> <code>Python</code> <code>PyTorch</code> <code>TorchVision</code> <code>FastAPI</code> <code>Computer Vision</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/anushkayerpude/open-wrapped">🎧 open-wrapped</a></h3>
+      <p><em>Cross-Platform Music Year in Review</em></p>
+      <p>Unified music Wrapped experience combining listening history across Spotify, Apple Music, and YouTube Music into top tracks, artists, minutes listened, and shareable visual summary cards.</p>
+      <br>
+      <code>Next.js 16</code> <code>TypeScript</code> <code>React 19</code> <code>Three.js</code> <code>shadcn</code> <code>Tailwind</code>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/anushkayerpude/BioCarbonMRV">𖥔 BioCarbonMRV</a></h3>
+      <p><em>AI-Powered Algae Carbon Sequestration dMRV Platform</em></p>
+      <p>Digital MRV platform built for <strong>HackOut @ DA-IICT</strong>. Reconciles IoT pond telemetry, hydro-met/remote-sensing proxies, and a Scikit-Learn biomass model with live WebSocket streaming, Leaflet/MapLibre maps, and tamper-evident verification workflows.</p>
+      <br>
+      <code>Python</code> <code>FastAPI</code> <code>Scikit-learn</code> <code>React 19</code> <code>TypeScript</code> <code>WebSockets</code> <code>Docker</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/anushkayerpude/mandi.ai">◇ Mandi.ai</a></h3>
+      <p><em>Hyperlocal Geospatial Intelligence for Street Vendors</em></p>
+      <p>Decision platform for street vegetable and fruit vendors in Ahmedabad. Recommends what, where, and when to sell using ward-level demand, competition, and stability scoring plus APMC budget allocation over an interactive Leaflet map.</p>
+      <br>
+      <code>TypeScript</code> <code>React</code> <code>Python</code> <code>FastAPI</code> <code>Leaflet</code> <code>Tailwind</code>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/anushkayerpude/paw-rakshak">✧ Paw-Rakshak</a></h3>
+      <p><em>Community Emergency Animal Rescue & Triage Network</em></p>
+      <p>Cross-platform Flutter app deployed on Firebase Hosting connecting citizens, 5km-radius volunteer rescuers, and veterinary helplines with instant Gemini-powered emergency first-aid triage and a transparent care ledger.</p>
+      <br>
+      <code>Flutter</code> <code>Dart</code> <code>Gemini AI</code> <code>Firebase</code> <code>Material 3</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/anushkayerpude/TransitPulseAI">⟡ TransitPulse AI</a></h3>
+      <p><em>Public Transport Operations Intelligence & Morning Brief Engine</em></p>
+      <p>Built for <strong>DevFest Gandhinagar Metro Hacks (PS-13)</strong>. Consolidates GMRC Metro, Janmarg BRTS, and AMTS CSV feeds with deterministic anomaly detection, Gemini root-cause explanations, Streamlit & FastAPI backends, Plotly charts, and automated PDF brief exports.</p>
+      <br>
+      <code>Python</code> <code>FastAPI</code> <code>Streamlit</code> <code>Pandas</code> <code>Plotly</code> <code>Gemini API</code> <code>ReportLab</code>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/anushkayerpude/NeuroDrive">✦ NeuroDrive</a></h3>
+      <p><em>Modular Autonomous Driving Perception Architecture</em></p>
+      <p>Perception and road-scene understanding stack designed around YOLO object detection, ByteTrack multi-object tracking, lane segmentation, monocular depth estimation, Kalman-filter motion estimation, trajectory prediction, and Time-to-Collision risk analysis.</p>
+      <br>
+      <code>Python</code> <code>PyTorch</code> <code>OpenCV</code> <code>Kalman Filter</code> <code>FastAPI</code> <code>Computer Vision</code>
+    </td>
+  </tr>
+</table>
+
+---
+
+### 𓆩 ⟡ 𓆪 GitHub.exe
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=anushkayerpude&hide_border=true&background=00000000&ring=FF2A85&fire=FF66B2&currStreakLabel=FF2A85&sideLabels=FCE7F3&dates=C026D3&sideNums=FCE7F3&currStreakNum=FF66B2" />
+</div>
+
+—
+
+<div align="center">
+  <code>train</code> → <code>simulate</code> → <code>evaluate</code> → <code>ovulate</code> → <code>optimize</code> → <code>repeat</code>
+  <br><br>
+  🐈 <em>Certified Fat-Cat Squeezer™</em>
+  <br><br>
+  <sub>Thanks for stalking my GitHub ♡</sub>
+  <br><br>
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:FF2A85,100:4A044E" width="100%" />
+</div>
