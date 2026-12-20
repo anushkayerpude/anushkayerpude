@@ -12,7 +12,63 @@
 
 <br><br>
 
+<a href="https://github.com/anushkayerpude">
+  <img src="https://img.shields.io/github/followers/anushkayerpude?style=for-the-badge&logo=github&label=FOLLOWERS&color=FF2A85&labelColor=18121E" />
+</a>
+<img src="https://komarev.com/ghpvc/?username=anushkayerpude&style=for-the-badge&label=PROFILE+VIEWS&color=FF2A85" />
+
 </div>
+
+---
+
+## 𓆩 ✦ 𓆪 About Me
+
+```txt
+name      : Anushka Yerpude
+role      : ML Systems & Computer Vision Engineer
+focus     : ML Harnessing × Computer Vision × 3D & Applied Systems
+toolkit   : PyTorch · Scikit-Learn · FastAPI · Next.js · Unity · Flutter
+currently : Harnessing ML models, CV pipelines & interactive 3D worlds
+status    : turning messy telemetry, pixels & audio into working systems...
+```
+
+I focus on harnessing machine learning, computer vision, and interactive 3D systems — turning raw sensor telemetry, camera feeds, geospatial data, and game environments into models and products that work reliably in practice.
+
+I build around:
+- ⟡ ML Harnessing & Evidence-Fused Scoring Pipelines
+- ⟢ Applied Computer Vision & MobileNetV3 / PyTorch Workflows
+- ✦ Autonomous Perception & Telemetry Anomaly Detection
+- ◈ Geospatial Intelligence & Hyperlocal Optimization
+- ✧ Unity 6 LTS Game AI, Echo Sonar & 3D Shaders
+- 𖥔 Cross-Platform Apps (Next.js, FastAPI, Flutter)
+
+If it involves harnessing ML for real-world data, building CV pipelines, or crafting 3D interactive worlds, I'm probably building it.
+
+---
+
+### 𓆩 ⟡ 𓆪 Engineering Foundations
+
+> *The core building blocks behind how I harness ML and build systems.*
+
+- ▫️ ML Harnessing & Deterministic + AI Hybrid Pipelines
+- ▫️ Computer Vision & Transfer Learning (PyTorch / TorchVision)
+- ▫️ Statistical Anomaly Detection & Biomass Modeling
+- ▫️ Geospatial Scoring & Multi-Source Telemetry Fusion
+- ▫️ Perception Architectures (Detection, Tracking, Depth, TTC)
+- ▫️ 3D Shaders, Acoustic Sonar & Game AI Mechanics
+- ▫️ Cross-Platform Engineering (FastAPI, Next.js, Flutter, Docker)
+
+---
+
+### 𓆩 𖥔 𓆪 Currently Exploring & Building
+
+> *Actively sharpening my craft across ML harnessing, vision, and 3D systems.*
+
+- ▫️ Harnessing lightweight PyTorch / TorchVision models for real-time CV feedback
+- ▫️ Modular autonomous perception pipelines (NeuroDrive)
+- ▫️ Physics-informed ML & verifiable environmental telemetry (BioCarbonMRV)
+- ▫️ 3D graphics, shaders & AI behaviors in Unity 6 LTS and Three.js
+- ▫️ Low-latency Python + TypeScript inference and telemetry backends
 
 ---
 
@@ -55,18 +111,64 @@
 
 ---
 
-### 𓆩 ⟡ 𓆪 Engineering Foundations
+### 𓆩 ✶ 𓆪 Tech Arsenal
 
-> *The core building blocks behind how I harness ML and build systems.*
-
-- ▫️ ML Harnessing & Deterministic + AI Hybrid Pipelines
-- ▫️ Computer Vision & Transfer Learning (PyTorch / TorchVision)
-- ▫️ Statistical Anomaly Detection & Biomass Modeling
-- ▫️ Geospatial Scoring & Multi-Source Telemetry Fusion
-- ▫️ Perception Architectures (Detection, Tracking, Depth, TTC)
-- ▫️ 3D Shaders, Acoustic Sonar & Game AI Mechanics
-- ▫️ Cross-Platform Engineering (FastAPI, Next.js, Flutter, Docker)
-
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>⟡ Languages</h4>
+      <img src="https://skillicons.dev/icons?i=python,ts,js,cs,dart" height="26" />
+      <br>
+      <sub>ML &amp; CV backends, 3D web interfaces, Unity scripts &amp; mobile apps</sub>
+      <br><br>
+      <code>Python</code> <code>TypeScript</code> <code>JavaScript</code> <code>C#</code> <code>Dart</code>
+    </td>
+    <td width="50%" valign="top">
+      <h4>⟢ ML, Vision &amp; AI</h4>
+      <img src="https://skillicons.dev/icons?i=pytorch,sklearn,opencv" height="26" />
+      <br>
+      <sub>Model harnessing, CV inspection, tracking, biomass modeling &amp; Gemini triage</sub>
+      <br><br>
+      <code>PyTorch</code> <code>TorchVision</code> <code>Scikit-Learn</code> <code>OpenCV</code> <code>Pandas</code> <code>NumPy</code> <code>SciPy</code> <code>Kalman Filter</code> <code>Gemini API</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>◈ Frontend, 3D &amp; Data Viz</h4>
+      <img src="https://skillicons.dev/icons?i=nextjs,react,vite,tailwind,threejs" height="26" />
+      <br>
+      <sub>Component UIs, 3D WebGL scenes &amp; interactive telemetry analytics</sub>
+      <br><br>
+      <code>Next.js 16</code> <code>React 19</code> <code>Vite</code> <code>Tailwind CSS</code> <code>shadcn</code> <code>Three.js</code> <code>Plotly</code> <code>Recharts</code>
+    </td>
+    <td width="50%" valign="top">
+      <h4>✧ Backend, Geospatial &amp; Telemetry</h4>
+      <img src="https://skillicons.dev/icons?i=fastapi,firebase" height="26" />
+      <br>
+      <sub>Inference APIs, WebSocket IoT streams, GIS maps &amp; PDF brief exports</sub>
+      <br><br>
+      <code>FastAPI</code> <code>Streamlit</code> <code>WebSockets</code> <code>Leaflet</code> <code>MapLibre GL</code> <code>ReportLab</code> <code>Firebase</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>𖥔 Game Dev &amp; Mobile</h4>
+      <img src="https://skillicons.dev/icons?i=unity,flutter" height="26" />
+      <br>
+      <sub>3D acoustic echo-sonar shaders, patrol AI &amp; cross-platform rescue apps</sub>
+      <br><br>
+      <code>Unity 6 LTS</code> <code>WebGL</code> <code>Flutter</code> <code>Material 3</code>
+    </td>
+    <td width="50%" valign="top">
+      <h4>✦ Infra, VCS &amp; Environment</h4>
+      <img src="https://skillicons.dev/icons?i=docker,git,github,macos" height="26" />
+      <br>
+      <sub>Containerized builds, version control &amp; local macOS workflow</sub>
+      <br><br>
+      <code>Docker</code> <code>Git</code> <code>GitHub</code> <code>macOS</code>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -147,7 +249,42 @@
   <img src="https://streak-stats.demolab.com?user=anushkayerpude&hide_border=true&background=00000000&ring=FF2A85&fire=FF66B2&currStreakLabel=FF2A85&sideLabels=FCE7F3&dates=C026D3&sideNums=FCE7F3&currStreakNum=FF66B2" />
 </div>
 
-—
+---
+
+### 𓆩 ᯓ 𓆪 Contributions, trying to make them alive
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/anushkayerpude/anushkayerpude/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" width="100%" />
+</div>
+
+---
+
+### 𓆩 ✧ 𓆪 Random Developer Lore
+
+```txt
+☕ caffeine          ██████████  100%
+🧠 ml harnessing     █████████░   90%
+🎮 unity & 3d tweaks ████████░░   85%
+🚀 hackathon sprints █████████░   90%
+🐈 cat obsession     ██████████  100%
+😴 sleep             ██░░░░░░░░   20%
+```
+
+---
+
+### 𓆩♡𓆪 Find Me Somewhere On The Internet
+
+<div align="center">
+  <a href="https://github.com/anushkayerpude">
+    <img src="https://img.shields.io/badge/GitHub-anushkayerpude-18121E?style=for-the-badge&logo=github&logoColor=FF2A85" />
+  </a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/anushka--yerpude-758933273">
+    <img src="https://img.shields.io/badge/LinkedIn-Anushka_Yerpude-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+</div>
+
+<br>
 
 <div align="center">
   <code>train</code> → <code>simulate</code> → <code>evaluate</code> → <code>ovulate</code> → <code>optimize</code> → <code>repeat</code>
@@ -156,5 +293,3 @@
   <br><br>
   <sub>Thanks for stalking my GitHub ♡</sub>
   <br><br>
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:FF2A85,100:4A044E" width="100%" />
-</div>
