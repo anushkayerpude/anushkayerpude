@@ -13,3 +13,44 @@
 <br><br>
 
 </div>
+
+---
+
+### 𓆩 ◇ 𓆪 What I Do
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>✦ ML Harnessing</h3>
+      PyTorch & TorchVision CV Pipelines<br>
+      Scikit-Learn & Physics-Informed Modeling<br>
+      Deterministic + AI Evidence Fusion<br>
+      Automated Anomaly & Triage Engines
+    </td>
+    <td width="50%" valign="top">
+      <h3>⟢ Computer Vision & Perception</h3>
+      MobileNetV3 Defect & Texture Inspection<br>
+      Continuous Dataset & Retraining Loops<br>
+      Multi-Object Detection & Tracking Design<br>
+      Depth, Motion & Collision-Risk Modeling
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>◈ 3D Worlds & Game AI</h3>
+      Unity 6 LTS & C# Gameplay Systems<br>
+      360° Acoustic Echo Sonar & Shaders<br>
+      Autonomous Ghost Patrol & Pursuit AI<br>
+      Three.js & WebGL Visual Experiences
+    </td>
+    <td width="50%" valign="top">
+      <h3>✧ Applied Systems & Apps</h3>
+      FastAPI, Next.js 16 & React Backends<br>
+      Geospatial & Transit Telemetry Engines<br>
+      Cross-Platform Flutter & Dart Apps<br>
+      WebSockets, Plotly & Dockerized Builds
+    </td>
+  </tr>
+</table>
+
+---
