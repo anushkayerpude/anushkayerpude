@@ -15,6 +15,5 @@
 <a href="https://github.com/anushkayerpude">
   <img src="https://img.shields.io/github/followers/anushkayerpude?style=for-the-badge&logo=github&label=FOLLOWERS&color=FF2A85&labelColor=18121E" />
 </a>
-<img src="https://komarev.com/ghpvc/?username=anushkayerpude&style=for-the-badge&label=PROFILE+VIEWS&color=FF2A85" />
 
 </div>
