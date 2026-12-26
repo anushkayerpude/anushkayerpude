@@ -212,7 +212,7 @@ Backend & Mobile → FastAPI · Streamlit · Flutter · Unity 6 LTS · Firebase 
 ### 𓆩 ᯓ 𓆪 Contributions, trying to make them alive
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/anushkayerpude/anushkayerpude/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" width="100%" />
+  <img src="./assets/github-contribution-grid-snake-dark.svg" alt="Snake animation" width="100%" />
 </div>
 
 ---
